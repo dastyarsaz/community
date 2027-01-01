@@ -1,7 +1,5 @@
-# معرفی پروژه‌ها | projects
+# پروژه‌ها | Projects
 
-Introduce external or community projects accurately with original author, source link and documented status. An introduction does not imply membership.
+Register a project from a public GitHub repository you own. Use [the Project template](../templates/editorial/project.md) and save it as `<github-username>__<project-slug>.md`. Select a project type in the metadata. A Creator profile is optional.
 
-این پوشه در مرحله آغازین است. برای ارسال اثر، [راهنمای مشارکت](../CONTRIBUTING.md) و [قالب‌ها](../templates/) را ببینید. فایل README این پوشه یک رکورد کاتالوگ نیست.
-
-قالب سازگار با سایت: [`project.md`](../templates/editorial/project.md).
+برای معرفی آثار دیگران از [مقالات](../articles/) استفاده کنید. [راهنمای مشارکت](../CONTRIBUTING.md)

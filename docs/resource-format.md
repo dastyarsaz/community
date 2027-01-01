@@ -32,3 +32,7 @@ Write `SKILL.md` with YAML frontmatter and concise instructions, place longer ma
 ## Portable knowledge
 
 Keep the original authorized files and source references in Git. Embeddings, chunking outputs and indexes are derived runtime state and must be regenerated or imported through validated platform-specific mechanisms. Do not put private datasets or credentials in this public repository.
+
+## Project documentation
+
+For assistants and workflows, document the role, inputs, outputs, dependencies, and stable references. Keep platform-specific runtime settings separate. For tools, describe interfaces, permissions, inputs, outputs, and dependencies. Link portable skills to their upstream `SKILL.md` and keep its directory and skill name consistent. Give knowledge resources their provenance and reuse terms.

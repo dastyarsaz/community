@@ -1,15 +1,17 @@
 ---
-title: "نام پروژه"
+title: "عنوان پروژه"
 summary: "خلاصه"
-category: "دسته‌بندی"
+kind: "other"
+repository_url: "https://github.com/owner/example"
+repository_name: "example"
+repository_id: 12345
+owner_login: "owner"
+owner_id: 67890
+registered_by_login: "owner"
+registered_by_id: 67890
+slug: "owner-example"
 tags: []
-kind: "project"
-published: "YYYY-MM-DD"
-developer: "نام سازنده"
-review: "discovered"
-testing: "untested"
-integrated: false
-sources: []
+related_projects: []
 ---
 
-پروژه، کاربرد و محدودیت‌های آن را معرفی کنید. منبع و نام سازنده اصلی را حفظ کنید.
+کاربرد، شیوهٔ استفاده و محدودیت‌های پروژه را توضیح دهید.

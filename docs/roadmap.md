@@ -27,3 +27,9 @@
 - [ ] آداپتورهای نصب و اعتبارسنجی نسخه، مستقل از انتشار عمومی.
 - [ ] بررسی استودیوی ساخت، ترکیب و آزمایش دستیارها پیش از انتخاب معماری.
 - [ ] ارزیابی، کنترل مصرف و اجرای مجاز ابزارها.
+
+## Maintainer review
+
+- [ ] Evaluate a lightweight CLI/TUI or a web dashboard, with optional messaging-service notifications and review actions. List pending contributions, explain validation failures, show content and diffs, and support verified merge, request changes, and close. Notify maintainers of new and updated contributions. Reuse existing authentication, validation, and verified merge.
+- [ ] Evaluate automatic synchronization of contributor branches with their base.
+- [ ] Measure and improve the time from contribution updates to validation feedback.

@@ -2,15 +2,18 @@
 
 [فارسی](CONTRIBUTING.md)
 
-1. Search for existing work; open an issue first for large changes.
-2. Fork the repository, create a branch, and choose the matching directory.
-3. Use a stable lowercase identifier, UTF-8 text, and the relevant template.
-4. Record original authorship, source, permission or license, and version.
-5. Describe dependencies, limits, and tests actually performed. Mark unverified concepts and demos honestly.
-6. Open a pull request; reviewers may request corrections before merging.
+1. Search for existing work. Fork the repository, branch from `main`, and choose one of the three collections below.
+2. Copy the matching template as a UTF-8 Markdown file. Titles and body text can be Persian, English, or bilingual. Include sources, attribution, permissions, and any tests actually performed.
+3. Open a PR against `dastyarsaz/community:main`. Wait for validation and editorial review. Update the same PR if a check or reviewer requests changes.
 
-Persian is the primary community language; English and bilingual contributions are welcome. Attribution never implies that a third-party author has joined this community. A public creator profile is voluntary.
+| Collection | Filename | Scope |
+|---|---|---|
+| [Articles](articles/) | `articles/<article-slug>.md` | Collaborative articles, tutorials, and introductions to third-party projects. Use the [article template](templates/editorial/article.md). |
+| [Projects](projects/) | `projects/<github-username>__<project-slug>.md` | Your public GitHub projects. Use the [project template](templates/editorial/project.md). A Creator profile is optional. |
+| [Creators](creators/) | `creators/<github-username>.md` | Your public profile. Use the [creator template](templates/editorial/creator.md). |
 
-A merged PR does not grant runtime access, publish a catalog record, or certify an artifact. Never submit API keys, access tokens, private data, or material you cannot lawfully share. Scripts, dependencies, and external services require separate runtime review.
+Article and Project slugs use lowercase ASCII letters and digits separated by single hyphens, such as `ai-in-solidworks`. The two underscores in `a-pouramini__paper-search.md` separate owner from slug. Choose a short Project slug. The Workspace suggests one based on the repository name and lets you change it before the first save. For a new Project, use a unique public `slug` in the frontmatter, such as `a-pouramini-paper-search`. Keep an existing Project's frontmatter `slug` when migrating its filename so the public URL stays the same.
 
-The repository-wide license policy is pending. See [licensing](docs/licensing.md). Website-based contributions are planned but not yet available.
+For a new Project, set the public GitHub `repository_url` and fill in the verified identity fields from the template. If these fields are missing, the check supplies the expected path and metadata for a repository you own. `related_projects` takes the public GitHub URLs of other registered projects. Ordinary contributors can edit or delete only their own Projects and Creator profile. Checks verify GitHub account and repository IDs independently of the submitted frontmatter. Organization repositories follow the existing maintainer review policy.
+
+You can also submit through the [Contributor Workspace](https://dastyarsaz.com/admin/). Preview submissions use the separate Community preview branch. Keep secrets and private data out of submissions. See [licensing](docs/licensing.md) for reuse permissions.

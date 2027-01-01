@@ -2,7 +2,7 @@ name: Request Community PR validation
 
 on:
   pull_request_target:
-    branches: [main]
+    branches: [main, test/contributor-workspace]
     types: [opened, reopened, synchronize, ready_for_review]
 
 permissions: {}
@@ -14,6 +14,19 @@ jobs:
     timeout-minutes: 2
     steps:
       - name: Dispatch the private validation sweep
+        if: github.base_ref == 'main'
         env:
           GH_TOKEN: ${{ secrets.WEBSITE_DISPATCH_TOKEN }}
         run: gh workflow run community-validation-sweep.yml --repo puraminy/dastyarsaz --ref main
+      - name: Dispatch exact Preview validation
+        if: github.base_ref == 'test/contributor-workspace'
+        env:
+          GH_TOKEN: ${{ secrets.WEBSITE_DISPATCH_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          [[ "$PR" =~ ^[1-9][0-9]*$ && "$HEAD_SHA" =~ ^[a-f0-9]{40}$ && "$BASE_SHA" =~ ^[a-f0-9]{40}$ ]]
+          gh workflow run community-validation.yml --repo puraminy/dastyarsaz --ref test/contributor-workspace \
+            -f "pr=$PR" -f "sha=$HEAD_SHA" -f "base=$BASE_SHA"
